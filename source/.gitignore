@@ -1,0 +1,11 @@
+__pycache__/
+node_modules/
+*.exr.tmp
+/site
+/cache/water/
+/renders/*
+!/renders/final/
+!/renders/explode/
+/renders/final/*.exr
+/renders/explode/*.exr
+/dist/

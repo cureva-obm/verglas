@@ -1,0 +1,1 @@
+{"name":"ice-watch-tools","private":true,"type":"module","dependencies":{"@fontsource-variable/commissioner":"^6.0.0","@fontsource/tenor-sans":"^6.0.0","@gltf-transform/cli":"^4.5.1","three":"^0.180.0"}}
